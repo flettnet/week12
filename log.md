@@ -1,0 +1,3 @@
+This week brought us back to using R, but instead of developing our own research, the exercise involved reproducing somebody else's. We looked at Ben Marwick's research comparing stone flakes from two archaeological sites in Thailand. The idea was to use his original data and follow the steps taken by another student who had already attempted to reproduce his findings.
+
+This relates quite closely to some of the difficulties I encountered throughout my PDAP. There is a difference between having a working R script and actually understanding how it works. If someone were to look at my research, they should be able to understand where I got my data and how I came to my conclusions without needing me there to explain it.
